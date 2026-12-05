@@ -1,0 +1,40 @@
+{
+  "name": "jext-workspace",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.4.2",
+  "engines": {
+    "node": "20.20.2",
+    "npm": "11.4.2"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/build-frontend.mjs",
+    "lint": "eslint frontend",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "6.3.1",
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@mui/material": "5.16.14",
+    "@tanstack/react-query": "5.90.5",
+    "dayjs": "1.11.13",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-hook-form": "7.62.0",
+    "recharts": "2.15.4",
+    "zustand": "4.5.6"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.23",
+    "@types/react-dom": "18.3.7",
+    "esbuild": "0.21.5",
+    "eslint": "9.38.0",
+    "playwright-core": "1.56.1",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.46.2",
+    "vite": "5.4.19"
+  }
+}
